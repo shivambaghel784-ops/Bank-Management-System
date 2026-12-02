@@ -1,0 +1,11 @@
+# Java compiled files
+*.class
+
+# VS Code settings
+.vscode/
+
+# Logs
+*.log
+
+# Secrets and credentials
+.env
